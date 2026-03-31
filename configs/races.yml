@@ -1,0 +1,37 @@
+race:
+  human:
+    name: "Человек"
+    description: "Люди - х*и на блюде"
+    stats:
+      base_attack: 10
+      base_defense: 10
+      base_health: 100
+      base_luck: 10
+      base_crit_chance: 0
+  elf:
+    name: "Эльф"
+    description: "Ушастые бляди, которые любят природу и магию"
+    stats:
+      base_attack: 11
+      base_defense: 6
+      base_health: 140
+      base_luck: 0
+      base_crit_chance: 0
+  dwarf:
+    name: "Дворф"
+    description: "Крепкие бляди, которые любят пиво и кузню"
+    stats:
+      base_attack: 9
+      base_defense: 18
+      base_health: 80
+      base_luck: 0
+      base_crit_chance: 0
+  orc:
+    name: "Орк"
+    description: "Грубые бляди, которые любят войну и разрушение"
+    stats:
+      base_attack: 15
+      base_defense: 5
+      base_health: 120
+      base_luck: 0
+      base_crit_chance: 0
